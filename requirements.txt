@@ -3,7 +3,7 @@ uvicorn[standard]
 pandas
 numpy
 joblib
-scikit-learn
+scikit-learn==1.6.1
 sqlalchemy
 psycopg2-binary
 python-dotenv
